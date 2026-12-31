@@ -1,0 +1,365 @@
+Running upstream build-msi.ps1 unmodified: C:\ff\clients\windows\packaging\build-msi.ps1
+1/4 client (release)
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded cfg-if v1.0.5
+  Downloaded block-buffer v0.12.2
+  Downloaded digest v0.11.3
+  Downloaded bytes v1.12.2
+  Downloaded serde_derive v1.0.230
+  Downloaded sha1 v0.11.0
+  Downloaded windows-threading v0.2.1
+  Downloaded crypto-common v0.2.2
+  Downloaded itoa v1.0.19
+  Downloaded windows-interface v0.59.3
+  Downloaded windows-numerics v0.3.1
+  Downloaded windows-result v0.4.1
+  Downloaded windows-strings v0.5.1
+  Downloaded windows-collections v0.3.2
+  Downloaded windows-implement v0.60.2
+  Downloaded windows-link v0.2.1
+  Downloaded data-encoding v2.11.1
+  Downloaded windows-future v0.3.2
+  Downloaded rand_core v0.10.1
+  Downloaded thiserror v2.0.21
+  Downloaded quote v1.0.47
+  Downloaded zmij v1.0.23
+  Downloaded cpufeatures v0.3.2
+  Downloaded windows-core v0.62.2
+  Downloaded httparse v1.10.1
+  Downloaded thiserror-impl v2.0.21
+  Downloaded chacha20 v0.10.2
+  Downloaded hybrid-array v0.4.16
+  Downloaded unicode-ident v1.0.27
+  Downloaded serde_core v1.0.230
+  Downloaded const-oid v0.10.3
+  Downloaded getrandom v0.4.4
+  Downloaded log v0.4.35
+  Downloaded tungstenite v0.30.0
+  Downloaded proc-macro2 v1.0.107
+  Downloaded memchr v2.8.4
+  Downloaded typenum v1.20.1
+  Downloaded serde v1.0.230
+  Downloaded http v1.6.0
+  Downloaded rand v0.10.5
+  Downloaded serde_json v1.0.157
+  Downloaded syn v2.0.119
+  Downloaded syn v3.0.10
+  Downloaded windows v0.62.2
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling cpufeatures v0.3.2
+   Compiling typenum v1.20.1
+   Compiling hybrid-array v0.4.16
+   Compiling serde_core v1.0.230
+   Compiling cfg-if v1.0.5
+   Compiling windows-result v0.4.1
+   Compiling windows-strings v0.5.1
+   Compiling getrandom v0.4.4
+   Compiling itoa v1.0.19
+   Compiling zmij v1.0.23
+   Compiling rand_core v0.10.1
+   Compiling syn v2.0.119
+   Compiling syn v3.0.10
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.2
+   Compiling thiserror v2.0.21
+   Compiling serde v1.0.230
+   Compiling serde_json v1.0.157
+   Compiling httparse v1.10.1
+   Compiling const-oid v0.10.3
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.21
+   Compiling digest v0.11.3
+   Compiling chacha20 v0.10.2
+   Compiling windows-interface v0.59.3
+   Compiling windows-implement v0.60.2
+   Compiling memchr v2.8.4
+   Compiling bytes v1.12.2
+   Compiling windows-core v0.62.2
+   Compiling http v1.6.0
+   Compiling rand v0.10.5
+   Compiling sha1 v0.11.0
+   Compiling windows-threading v0.2.1
+   Compiling data-encoding v2.11.1
+   Compiling log v0.4.35
+   Compiling windows-future v0.3.2
+   Compiling tungstenite v0.30.0
+   Compiling freefall-protocol v0.6.0 (C:\ff\clients\protocol)
+   Compiling windows-numerics v0.3.1
+   Compiling windows-collections v0.3.2
+   Compiling windows v0.62.2
+   Compiling freefall-client-core v0.6.0 (C:\ff\clients\core)
+   Compiling freefall-windows v0.6.0 (C:\ff\clients\windows)
+    Finished `release` profile [optimized] target(s) in 1m 13s
+freefall-windows.exe: the client needs no Visual C++ runtime DLL
+2/4 python.org embeddable Python 3.13.17, checked and signed
+3/4 brain and its hash-locked dependencies (wheels only)
+    brain-lock-windows.txt matches pyproject.toml (36 exact pins, each hashed)
+Collecting annotated-types==0.8.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 1))
+  Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting anyio==4.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 4))
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Collecting attrs==26.1.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 7))
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting certifi==2026.11.20 (from -r C:\ff\scripts\brain-lock-windows.txt (line 10))
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting cffi==2.1.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 13))
+  Downloading cffi-2.1.1-cp313-cp313-win_amd64.whl (185 kB)
+Collecting click==8.5.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 114))
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Collecting cryptography==51.0.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 117))
+  Downloading cryptography-51.0.1-cp311-abi3-win_amd64.whl (4.0 MB)
+     ---------------------------------------- 4.0/4.0 MB 504.7 MB/s  0:00:00
+Collecting h11==0.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 180))
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting httpcore==1.0.9 (from -r C:\ff\scripts\brain-lock-windows.txt (line 183))
+  Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Collecting httpx==0.29.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 186))
+  Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Collecting httpx-sse==0.4.3 (from -r C:\ff\scripts\brain-lock-windows.txt (line 189))
+  Downloading httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+Collecting idna==3.20 (from -r C:\ff\scripts\brain-lock-windows.txt (line 192))
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+Collecting jsonschema==4.26.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 195))
+  Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Collecting jsonschema-specifications==2025.9.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 198))
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting mcp==1.30.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 201))
+  Downloading mcp-1.30.0-py3-none-any.whl (234 kB)
+Collecting msgpack==1.2.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 204))
+  Downloading msgpack-1.2.4-cp313-cp313-win_amd64.whl (77 kB)
+Collecting mss==10.2.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 296))
+  Downloading mss-10.2.0-py3-none-any.whl (67 kB)
+Collecting pillow==13.0.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 299))
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+     ---------------------------------------- 7.3/7.3 MB 650.6 MB/s  0:00:00
+Collecting pycparser==3.12 (from -r C:\ff\scripts\brain-lock-windows.txt (line 383))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Collecting pydantic==2.14.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 386))
+  Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Collecting pydantic-core==2.50.5 (from -r C:\ff\scripts\brain-lock-windows.txt (line 389))
+  Downloading pydantic_core-2.50.5-cp313-cp313-win_amd64.whl (2.3 MB)
+     ---------------------------------------- 2.3/2.3 MB 498.5 MB/s  0:00:00
+Collecting pydantic-settings==2.16.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 530))
+  Downloading pydantic_settings-2.16.4-py3-none-any.whl (85 kB)
+Collecting pyjwt==2.15.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 533))
+  Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+Collecting python-dotenv==1.2.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 536))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Collecting python-multipart==0.0.34 (from -r C:\ff\scripts\brain-lock-windows.txt (line 539))
+  Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+Collecting python-socks==3.2.2 (from -r C:\ff\scripts\brain-lock-windows.txt (line 542))
+  Downloading python_socks-3.2.2-py3-none-any.whl (49 kB)
+Collecting pywin32==312 (from -r C:\ff\scripts\brain-lock-windows.txt (line 545))
+  Downloading pywin32-312-cp313-cp313-win_amd64.whl (6.9 MB)
+     ---------------------------------------- 6.9/6.9 MB 480.4 MB/s  0:00:00
+Collecting referencing==0.37.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 567))
+  Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Collecting rpds-py==2026.9.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 570))
+  Downloading rpds_py-2026.9.1-cp313-cp313-win_amd64.whl (222 kB)
+Collecting setuptools==84.2.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 699))
+  Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+     --------------------------------------- 876.3/876.3 kB 651.5 MB/s  0:00:00
+Collecting sse-starlette==3.8.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 702))
+  Downloading sse_starlette-3.8.0-py3-none-any.whl (20 kB)
+Collecting starlette==1.10.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 705))
+  Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Collecting typing-extensions==4.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 708))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting typing-inspection==0.4.5 (from -r C:\ff\scripts\brain-lock-windows.txt (line 711))
+  Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Collecting uvicorn==0.57.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 714))
+  Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
+Collecting websockets==15.0.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 717))
+  Downloading websockets-15.0.1-cp313-cp313-win_amd64.whl (176 kB)
+Installing collected packages: websockets, uvicorn, typing-inspection, typing-extensions, starlette, sse-starlette, setuptools, rpds-py, referencing, pywin32, python-socks, python-multipart, python-dotenv, pyjwt, pydantic-settings, pydantic-core, pydantic, pycparser, pillow, mss, msgpack, mcp, jsonschema-specifications, jsonschema, idna, httpx-sse, httpx, httpcore, h11, cryptography, click, cffi, certifi, attrs, anyio, annotated-types
+
+Successfully installed annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 click-8.5.1 cryptography-51.0.1 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 httpx-sse-0.4.3 idna-3.20 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 mcp-1.30.0 msgpack-1.2.4 mss-10.2.0 pillow-13.0.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydantic-settings-2.16.4 pyjwt-2.15.1 python-dotenv-1.2.4 python-multipart-0.0.34 python-socks-3.2.2 pywin32-312 referencing-0.37.0 rpds-py-2026.9.1 setuptools-84.2.1 sse-starlette-3.8.0 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 websockets-15.0.1
+No broken requirements found.
+Collecting annotated-types==0.8.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 1))
+  Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting anyio==4.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 4))
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Collecting attrs==26.1.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 7))
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting certifi==2026.11.20 (from -r C:\ff\scripts\brain-lock-windows.txt (line 10))
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting cffi==2.1.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 13))
+  Downloading cffi-2.1.1-cp313-cp313-win_amd64.whl (185 kB)
+Collecting click==8.5.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 114))
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Collecting cryptography==51.0.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 117))
+  Downloading cryptography-51.0.1-cp311-abi3-win_amd64.whl (4.0 MB)
+     ---------------------------------------- 4.0/4.0 MB 480.4 MB/s  0:00:00
+Collecting h11==0.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 180))
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting httpcore==1.0.9 (from -r C:\ff\scripts\brain-lock-windows.txt (line 183))
+  Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Collecting httpx==0.29.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 186))
+  Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Collecting httpx-sse==0.4.3 (from -r C:\ff\scripts\brain-lock-windows.txt (line 189))
+  Downloading httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+Collecting idna==3.20 (from -r C:\ff\scripts\brain-lock-windows.txt (line 192))
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+Collecting jsonschema==4.26.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 195))
+  Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Collecting jsonschema-specifications==2025.9.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 198))
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting mcp==1.30.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 201))
+  Downloading mcp-1.30.0-py3-none-any.whl (234 kB)
+Collecting msgpack==1.2.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 204))
+  Downloading msgpack-1.2.4-cp313-cp313-win_amd64.whl (77 kB)
+Collecting mss==10.2.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 296))
+  Downloading mss-10.2.0-py3-none-any.whl (67 kB)
+Collecting pillow==13.0.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 299))
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+     ---------------------------------------- 7.3/7.3 MB 606.2 MB/s  0:00:00
+Collecting pycparser==3.12 (from -r C:\ff\scripts\brain-lock-windows.txt (line 383))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Collecting pydantic==2.14.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 386))
+  Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Collecting pydantic-core==2.50.5 (from -r C:\ff\scripts\brain-lock-windows.txt (line 389))
+  Downloading pydantic_core-2.50.5-cp313-cp313-win_amd64.whl (2.3 MB)
+     ---------------------------------------- 2.3/2.3 MB 829.2 MB/s  0:00:00
+Collecting pydantic-settings==2.16.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 530))
+  Downloading pydantic_settings-2.16.4-py3-none-any.whl (85 kB)
+Collecting pyjwt==2.15.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 533))
+  Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+Collecting python-dotenv==1.2.4 (from -r C:\ff\scripts\brain-lock-windows.txt (line 536))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Collecting python-multipart==0.0.34 (from -r C:\ff\scripts\brain-lock-windows.txt (line 539))
+  Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+Collecting python-socks==3.2.2 (from -r C:\ff\scripts\brain-lock-windows.txt (line 542))
+  Downloading python_socks-3.2.2-py3-none-any.whl (49 kB)
+Collecting pywin32==312 (from -r C:\ff\scripts\brain-lock-windows.txt (line 545))
+  Downloading pywin32-312-cp313-cp313-win_amd64.whl (6.9 MB)
+     ---------------------------------------- 6.9/6.9 MB 699.2 MB/s  0:00:00
+Collecting referencing==0.37.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 567))
+  Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Collecting rpds-py==2026.9.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 570))
+  Downloading rpds_py-2026.9.1-cp313-cp313-win_amd64.whl (222 kB)
+Collecting setuptools==84.2.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 699))
+  Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+     --------------------------------------- 876.3/876.3 kB 598.0 MB/s  0:00:00
+Collecting sse-starlette==3.8.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 702))
+  Downloading sse_starlette-3.8.0-py3-none-any.whl (20 kB)
+Collecting starlette==1.10.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 705))
+  Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Collecting typing-extensions==4.16.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 708))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting typing-inspection==0.4.5 (from -r C:\ff\scripts\brain-lock-windows.txt (line 711))
+  Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Collecting uvicorn==0.57.0 (from -r C:\ff\scripts\brain-lock-windows.txt (line 714))
+  Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
+Collecting websockets==15.0.1 (from -r C:\ff\scripts\brain-lock-windows.txt (line 717))
+  Downloading websockets-15.0.1-cp313-cp313-win_amd64.whl (176 kB)
+Installing collected packages: websockets, uvicorn, typing-inspection, typing-extensions, starlette, sse-starlette, setuptools, rpds-py, referencing, pywin32, python-socks, python-multipart, python-dotenv, pyjwt, pydantic-settings, pydantic-core, pydantic, pycparser, pillow, mss, msgpack, mcp, jsonschema-specifications, jsonschema, idna, httpx-sse, httpx, httpcore, h11, cryptography, click, cffi, certifi, attrs, anyio, annotated-types
+
+Successfully installed annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 click-8.5.1 cryptography-51.0.1 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 httpx-sse-0.4.3 idna-3.20 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 mcp-1.30.0 msgpack-1.2.4 mss-10.2.0 pillow-13.0.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydantic-settings-2.16.4 pyjwt-2.15.1 python-dotenv-1.2.4 python-multipart-0.0.34 python-socks-3.2.2 pywin32-312 referencing-0.37.0 rpds-py-2026.9.1 setuptools-84.2.1 sse-starlette-3.8.0 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 websockets-15.0.1
+    pip installed 36 packages, every one an exact pin
+Processing .\.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: freefall
+  Building wheel for freefall (pyproject.toml): started
+  Building wheel for freefall (pyproject.toml): finished with status 'done'
+  Created wheel for freefall: filename=freefall-0.6.0-py3-none-any.whl size=1053201 sha256=32188caa2e9b4e9cbd85ba65daa09cc536c7e0ead51f9ab75337bf2ebc642898
+  Stored in directory: C:\Users\runneradmin\AppData\Local\Temp\pip-ephem-wheel-cache-6_iudm5k\wheels\ee\d4\d3\6c10eea26f077eefdce98abd2b8364ab040ec59cbfd3e21902
+Successfully built freefall
+Installing collected packages: freefall
+Successfully installed freefall-0.6.0
+WARNING: Target directory C:\ff\clients\windows\packaging\out\stage\brain\python\Lib\site-packages\bin already exists. Specify --upgrade to force replacement.
+Collecting pip==26.3.1 (from -r C:\ff\clients\windows\packaging\build-pip-lock.txt (line 6))
+  Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+     ---------------------------------------- 2.0/2.0 MB 138.6 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.2
+    Uninstalling pip-26.2.2:
+      Successfully uninstalled pip-26.2.2
+Successfully installed pip-26.3.1
+launcher: C:\ff\clients\windows\packaging\out\stage\bin\freefall.exe
+launcher: C:\ff\clients\windows\packaging\out\stage\bin\freefall-brain.exe
+freefall.exe: the pinned pip's launcher for the bundled Python
+freefall-brain.exe: the pinned pip's launcher for the bundled Python
+left out (48): setuptools, setuptools-84.2.1.dist-info, _distutils_hack, distutils-precedence.pth, adodbapi, isapi, pythonwin, win32com, win32comext, pythoncom.py, Demos, test, scripts, include, libs, _winxptheme.pyd, mmapfile.pyd, odbc.pyd, perfmon.pyd, perfmondata.dll, pythonservice.exe, servicemanager.pyd, timer.pyd, win32clipboard.pyd, win32console.pyd, win32cred.pyd, win32crypt.pyd, win32event.pyd, win32evtlog.pyd, win32file.pyd, win32gui.pyd, win32help.pyd, win32inet.pyd, win32lz.pyd, win32net.pyd, win32pdh.pyd, win32pipe.pyd, win32print.pyd, win32process.pyd, win32profile.pyd, win32ras.pyd, win32security.pyd, win32service.pyd, win32trace.pyd, win32transaction.pyd, win32ts.pyd, win32wnet.pyd, pythoncom313.dll
+brain freefall 3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+pywin32 ok
+not signed (21):
+  bin\freefall-brain.exe
+  bin\freefall-windows.exe
+  bin\freefall.exe
+  brain\python\Lib\site-packages\_cffi_backend.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\cryptography\hazmat\bindings\_rust.pyd
+  brain\python\Lib\site-packages\msgpack\_cmsgpack.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_avif.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imaging.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imagingcms.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imagingft.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imagingmath.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imagingmorph.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_imagingtk.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\PIL\_webp.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\pydantic_core\_pydantic_core.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\pywin32_system32\pywintypes313.dll
+  brain\python\Lib\site-packages\rpds\rpds.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\websockets\speedups.cp313-win_amd64.pyd
+  brain\python\Lib\site-packages\win32\_win32sysloader.pyd
+  brain\python\Lib\site-packages\win32\win32api.pyd
+  brain\python\Lib\site-packages\win32\win32job.pyd
+4/4 MSI (WiX 5.0.2)
+You can invoke the tool using the following command: wix
+Tool 'wix' (version '5.0.2') was successfully installed.
+built C:\ff\clients\windows\packaging\out\Freefall-0.6.0-x64.msi
+sha256 52BF5ACBBDF2D703C6B0095C1D395E0F33FF2C7FC4AAB241DE4F2A77160333C5
+Not signed and not published. Install for a test with: msiexec /i "C:\ff\clients\windows\packaging\out\Freefall-0.6.0-x64.msi"
+wix CLI not found; installing global dotnet tool wix 5.0.2...
+Creating ephemeral self-signed code-signing certificate (CN=Freefall v0.6.0 Self-Signed)...
+Signing 'C:\ff\clients\windows\packaging\out\stage\bin\freefall-windows.exe' with TSA 'http://timestamp.digicert.com'...
+Signed 'C:\ff\clients\windows\packaging\out\stage\bin\freefall-windows.exe' successfully.
+Adding WiX extension WixToolset.UI.wixext/5.0.2 in C:\ff\clients\windows\packaging\out
+Repacking MSI with WiX 5.0.2 -> D:\a\freefall-msi-fix-verify-script-parse-err\freefall-msi-fix-verify-script-parse-err\out\Freefall-windows-x64.msi
+Signing 'D:\a\freefall-msi-fix-verify-script-parse-err\freefall-msi-fix-verify-script-parse-err\out\Freefall-windows-x64.msi' with TSA 'http://timestamp.digicert.com'...
+Signed 'D:\a\freefall-msi-fix-verify-script-parse-err\freefall-msi-fix-verify-script-parse-err\out\Freefall-windows-x64.msi' successfully.
+Running upstream check_msi.py tables: C:\ff\scripts\ci\check_msi.py
+Purging ephemeral signing certificate and private key: D7E4546259C4D4AE972912F8518C439851E6C75D
+Build and sign completed cleanly. Private key purged: True
+=== Step 10: Verify Authenticode signature and run Defender scan ===
+Temporarily trusting certificate 'D7E4546259C4D4AE972912F8518C439851E6C75D' in Cert:\LocalMachine\Root...
+Running Microsoft Defender scan: C:\Program Files\Windows Defender\MpCmdRun.exe -Scan -ScanType 3 -File D:\a\freefall-msi-fix-verify-script-parse-err\freefall-msi-fix-verify-script-parse-err\out\Freefall-windows-x64.msi
+Removing temporary trust certificate 'D7E4546259C4D4AE972912F8518C439851E6C75D' from Cert:\LocalMachine\Root...
+Wrote verification and scan report to 'out/windows-verify.json' (status: PASS).
+=== Step 11: Compare signed MSI contents against upstream v0.6.0 ===
+Downloading upstream MSI (attempt 1/3): https://github.com/walidboulanouar/freefall/releases/download/v0.6.0/Freefall-windows-x64.msi
+Extracting upstream MSI...
+Extracting signed MSI...
+MSI content comparison FAILED:
+  Added (1): ted/Freefall-windows-x64.msi
+  Removed (1): ted/upstream.msi
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/cffi-2.1.1.dist-info/RECORD]: Unexpected content modification (upstream=5af81efe4b8a5ac984e689cccab6e39215a0e2a54e5375dcbff64192124c2aee, signed=d3431eb9c7e82afc46d5638eba1debacad22d584bdc6a55a6eaa375309a49bc8).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/freefall-0.6.0.dist-info/RECORD]: Unexpected content modification (upstream=5abe0b6a84bfbc770de6d03ceeb5f596b8a6243d10840b511f0d4a9f6baeab7a, signed=860d518f59ade5ee9eac3638815bd2ecf2e0dc77375713f28aaa6d325d1b9129).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/httpx-0.29.0.dist-info/RECORD]: Unexpected content modification (upstream=7d12dc5e4882762774cb46cc79c5487b6bc9b86081a6cfa3da789b2e54b601bd, signed=e571fa7ea9b2607d53ff47cc3ea289a6f0b0650e2b928c8c5bb7193ecd2282a2).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/idna-3.20.dist-info/RECORD]: Unexpected content modification (upstream=43bb66e697f85a2fba5c830e53e08796656bf615cd641c93604f8f21e366cec1, signed=1e8978af8db3d7b2f0769491a9adaccdfd3bc643c5f550dd34a4e70ddd13bac5).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/jsonschema-4.26.0.dist-info/RECORD]: Unexpected content modification (upstream=660a942ae7ac9b5e74de5546e3c846f7dcd9038afe658d38a58cee91dc3a4f28, signed=7c3c1b59cf17da3ce45170dcf340cc57109a4754df5ed7fc12b33cc67f3f07f2).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/mcp-1.30.0.dist-info/RECORD]: Unexpected content modification (upstream=1af5bf7af8b7481721ac21a4e75c7316c77e5bf494a667c8959b5ab92554fe15, signed=d915a9b1eb453495203ae278dd31bbbc6f8cef8350c729ff6eb3e47091d4a7a3).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/mss-10.2.0.dist-info/RECORD]: Unexpected content modification (upstream=e80f1a320ce4f275ca38d88bb50d0e0d87037cc7b189149ba375618c9cdd40cc, signed=803f4217406207964f3d54b05de7ee1a4418b85c4eab31bcbd302a5e281aba6b).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/python_dotenv-1.2.4.dist-info/RECORD]: Unexpected content modification (upstream=28618caca1877c2857094e1ebdf8bc2b669ad7e61a663101d8c9f2a6effc75d2, signed=081e7290342c5b3aa4bbd29d45144ef95fe55731b667758753b84e819def0e62).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/pywin32-312.dist-info/RECORD]: Unexpected content modification (upstream=a85db7237a110af5f4fc9511c3dc55e7ce0a4b31b89faf0632a68e6ed72fc471, signed=032c8c913f4bb834ca5983b1137e180764ac321c5b6be916f8cf5eb7e4f56f06).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/uvicorn-0.57.0.dist-info/RECORD]: Unexpected content modification (upstream=28a17bfb4b594c10792697bfc6561e13a18652554f042477c57bbb57441056ad, signed=90d1b90b760149a54971a91064e8288ad5869c6f842b95c3571a1eff9cc0000f).
+  Unexpected diff [ted/PFiles64/Freefall/brain/python/Lib/site-packages/websockets-15.0.1.dist-info/RECORD]: Unexpected content modification (upstream=8129695f7370cd197ecd29053c15053138f8db4d7ed9d4e00234269f67e7c6c7, signed=46c2b13077a522bfea70c98b1f7429dae065e098447fc09b54105d6435f7127c).
+
+PSMessageDetails      : 
+Exception             : System.Management.Automation.RuntimeException: Compare MSI contents script exited with code 1
+TargetObject          : Compare MSI contents script exited with code 1
+CategoryInfo          : OperationStopped: (Compare MSI content… exited with code 1:String) [], RuntimeException
+FullyQualifiedErrorId : Compare MSI contents script exited with code 1
+ErrorDetails          : 
+InvocationInfo        : System.Management.Automation.InvocationInfo
+ScriptStackTrace      : at <ScriptBlock>, D:\a\_temp\4c98ff37-41b2-4762-934f-357fbe975787.ps1: line 14
+                        at <ScriptBlock>, <No file>: line 1
+PipelineIterationInfo : {}
+
+

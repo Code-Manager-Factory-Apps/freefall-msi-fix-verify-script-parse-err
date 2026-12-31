@@ -1,8 +1,8 @@
 {
   "status": "blocked",
-  "reason": "GitHub publication could not be attempted: this lane has no configured Git remote, gh auth status reports no logged-in GitHub host, and this lane is prohibited from running git push.",
-  "repository": "Code-Manager-Factory-Apps/freefall-v0-6-0-windows-msi-signed-rebui",
-  "remote_main_verified": false,
+  "reason": "GitHub write credentials unavailable. No push or new Windows run. The signed release tag is absent from the remote refs.",
+  "repository": "Code-Manager-Factory-Apps/freefall-msi-commit-attached-workflow-ve",
+  "remote_main_verified": true,
   "workflow": ".github/workflows/build-signed-msi.yml",
   "workflow_run_id": null,
   "workflow_conclusion": null,
@@ -28,18 +28,10 @@
     }
   },
   "local_tree": {
-    "restored_paths_tracked": [
-      ".github/workflows/build-signed-msi.yml",
-      ".gitignore",
-      "scripts/",
-      "reviews/",
-      "features/",
-      "data/",
-      "docs/",
-      "public-cert/",
-      "shared/"
-    ],
-    "remote_main_presence_verified": false
+    "workflow_present": true,
+    "attachments_byte_identical": true,
+    "attachment_commit": "ff7cfdb839c01227d6e50ce6377eed6f01cb1db8",
+    "pushed": false
   },
   "acceptance_gate": {
     "command": "python3 scripts/acceptance_gate.py --root . --strict",
@@ -64,5 +56,14 @@
       "review:code-reviewer",
       "review:red-team-review"
     ]
+  },
+  "remote_main_sha": "1ad70d45c84c832c49c5f2c2f10aa462ef60dfa7",
+  "previous_failure": {
+    "run_id": 53012808747,
+    "commit_sha": "0f071bf4995951a7f82d7f562e6808b931e8682e",
+    "conclusion": "failure",
+    "log_url": "https://raw.githubusercontent.com/Code-Manager-Factory-Apps/freefall-msi-commit-attached-workflow-ve/diag/out/build.log",
+    "location": "scripts/verify-and-scan-msi.ps1:126 char:40",
+    "line": "\"MpCmdRun.exe exited with code $exitCode: $rawOutput\""
   }
 }

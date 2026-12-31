@@ -18,14 +18,23 @@ const THREAT_CATEGORIES = [
 function safeReportLink(path) {
   if (typeof path !== 'string' || !path.trim()) return null;
   const value = path.trim();
-  if (/^(?:https?:\/\/|\.\.?\/|[\w./-]+$)/i.test(value) && !/^javascript:/i.test(value)) return value;
-  return null;
+  if (/^(?!\/\/)[\w./-]+$/.test(value)) return value;
+  if (!/^https?:\/\//i.test(value)) return null;
+  try {
+    return new URL(value).href;
+  } catch {
+    return null;
+  }
+}
+
+function tone(value) {
+  return statusClass(value).replace(/^status-/, '');
 }
 
 function renderFinding(finding) {
   const severity = finding?.severity || 'Unspecified severity';
   const item = el('li', { className: 'review-finding' });
-  item.append(badge(severity, statusClass(severity)));
+  item.append(badge(severity, tone(severity)));
   item.append(el('strong', { text: finding?.location || 'Location not recorded' }));
   item.append(el('p', { text: finding?.description || 'Finding description not recorded.' }));
   if (finding?.recommendation) item.append(el('p', { className: 'review-recommendation', text: `Recommendation: ${finding.recommendation}` }));
@@ -33,10 +42,12 @@ function renderFinding(finding) {
 }
 
 function renderReview(review, expectedName) {
-  const article = el('article', { className: 'review-card' });
+  const verdictTone = tone(review?.verdict);
+  const verdict = ['pass', 'fail'].includes(verdictTone) ? verdictTone : 'inconclusive';
+  const article = el('article', { className: 'review-card', 'data-verdict': verdict });
   const heading = el('div', { className: 'review-card-heading' });
   heading.append(el('h3', { text: review?.name || expectedName }));
-  heading.append(badge(review?.verdict || 'No verdict recorded', statusClass(review?.verdict)));
+  heading.append(badge(review?.verdict || 'No verdict recorded', verdictTone));
   article.append(heading);
   if (review?.role) article.append(el('p', { className: 'review-role', text: review.role }));
   if (review?.summary) article.append(el('p', { text: review.summary }));
@@ -48,7 +59,7 @@ function renderReview(review, expectedName) {
     const category = categories.find(item => String(item?.category || '').trim().toLowerCase() === name.toLowerCase());
     const row = el('div', { className: 'review-threat-row', role: 'listitem' });
     row.append(el('span', { text: name }));
-    row.append(badge(category?.status || 'Not assessed', statusClass(category?.status)));
+    row.append(badge(category?.status || 'Not assessed', tone(category?.status)));
     if (category?.notes) row.append(el('small', { text: category.notes }));
     matrix.append(row);
   }
@@ -88,7 +99,7 @@ export function renderReviews(container, data) {
   heading.append(el('h2', { text: 'Independent adversarial reviews' }));
   heading.append(el('p', { text: `Three separate reviews cover ${THREAT_CATEGORIES.length} threat categories each.` }));
   fragment.append(heading);
-  const grid = el('div', { className: 'reviews-grid' });
+  const grid = el('div', { className: 'review-grid' });
   for (const [id, name] of EXPECTED) grid.append(renderReview(byId.get(id), name));
   fragment.append(grid);
   container.replaceChildren(fragment);

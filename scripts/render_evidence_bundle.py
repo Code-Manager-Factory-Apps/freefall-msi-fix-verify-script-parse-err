@@ -33,16 +33,22 @@ def scan_entry(source, name, key):
     if not isinstance(value, dict) or not value:
         return None
     entry = dict(value)
+    entry["tool"] = name
     entry["name"] = name
     entry["scanner"] = name
     return entry
 
 
+def review_records(raw):
+    data = raw.get("reviews", raw) if isinstance(raw, dict) else raw
+    if isinstance(data, list):
+        return {item.get("id") or item.get("name"): item
+                for item in data if isinstance(item, dict)}
+    return data if isinstance(data, dict) else {}
+
+
 def review_verdicts(raw):
-    if isinstance(raw, dict):
-        data = raw.get("reviews", raw)
-    else:
-        data = {}
+    data = review_records(raw)
     result = {}
     for name in REVIEW_NAMES:
         value = data.get(name)
@@ -96,13 +102,17 @@ def main():
     evidence["scans"] = scans
     reviews = review_verdicts(load(args.reviews, {}))
     evidence["reviews"] = reviews
-    for field in ("diff", "hygiene"):
+    for field, key in (("diff", "content_diff"), ("hygiene", "secret_hygiene")):
         value = load(getattr(args, field), None)
         if value is not None:
-            evidence[field] = value
+            evidence[key] = value
 
     cert = evidence.setdefault("certificate", {})
     if isinstance(cert, dict):
+        if evidence.get("cert_subject"):
+            cert["subject"] = evidence["cert_subject"]
+        if evidence.get("cert_thumbprint"):
+            cert["thumbprint_sha1"] = evidence["cert_thumbprint"]
         cert["public_cer_path"] = "public-cert/Freefall-v0.6.0-SelfSigned.cer"
         cert["public_pem_path"] = "public-cert/Freefall-v0.6.0-SelfSigned.pem"
 

@@ -23,7 +23,7 @@ def gh(repo, *args, check=True):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--repo", default="Code-Manager-Factory-Apps/freefall-v0-6-0-windows-msi-signed-rebui")
+    p.add_argument("--repo", default="Code-Manager-Factory-Apps/freefall-msi-commit-attached-workflow-ve")
     p.add_argument("--workflow", default="build-signed-msi.yml")
     p.add_argument("--ref", default="main")
     p.add_argument("--tag", default="v0.6.0-signed")

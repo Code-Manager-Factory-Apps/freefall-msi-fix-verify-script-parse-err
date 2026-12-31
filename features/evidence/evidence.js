@@ -55,7 +55,8 @@ function normalizeDiffItems(contentDiff) {
 
 function renderSignatureCard(title, sig, isClientExe = false) {
   const data = sig ?? {};
-  const status = data.authenticode_status || (isClientExe && data.signed === false ? 'unsigned' : 'not_available');
+  const status = data.authenticode_status || data.status || (isClientExe && data.signed === false ? 'unsigned' : 'not_available');
+  const thumbprint = data.thumbprint || data.signer_thumbprint;
   const statusTone = statusClass(status);
   const exitCode = data.signtool_verify_exit;
 
@@ -74,8 +75,8 @@ function renderSignatureCard(title, sig, isClientExe = false) {
       ),
       ...makeDataRow(
         'Thumbprint',
-        data.thumbprint
-          ? el('span', {}, [el('span', { className: 'hash', text: data.thumbprint }), ' ', copyButton(data.thumbprint, 'Copy')])
+        thumbprint
+          ? el('span', {}, [el('span', { className: 'hash', text: thumbprint }), ' ', copyButton(thumbprint, 'Copy')])
           : el('span', { className: 'muted', text: 'Not recorded' }),
       ),
       isClientExe
@@ -152,13 +153,14 @@ function renderShaTable(evidence) {
 }
 
 function renderDiffSection(contentDiff) {
-  const diff = contentDiff ?? {};
+  const diff = { ...contentDiff };
+  diff.modified_files ??= [...(diff.allowed_diffs ?? []), ...(diff.unexpected_diffs ?? [])];
   const diffStatus = diff.status || 'not_available';
   const items = normalizeDiffItems(diff);
 
   const summaryBar = el('div', { className: 'filter-bar' }, [
     badge(`Diff: ${diffStatus}`, statusClass(diffStatus).replace('status-', '')),
-    badge(`Total: ${diff.total_files ?? items.length}`, 'neutral'),
+    badge(`Total: ${diff.total_files ?? diff.counts?.signed_files ?? items.length}`, 'neutral'),
     badge(`Added: ${Array.isArray(diff.added_files) ? diff.added_files.length : 0}`, Array.isArray(diff.added_files) && diff.added_files.length > 0 ? 'fail' : 'pass'),
     badge(`Removed: ${Array.isArray(diff.removed_files) ? diff.removed_files.length : 0}`, Array.isArray(diff.removed_files) && diff.removed_files.length > 0 ? 'na' : 'pass'),
     badge(`Modified: ${Array.isArray(diff.modified_files) ? diff.modified_files.length : 0}`, Array.isArray(diff.modified_files) && diff.modified_files.length > 0 ? 'na' : 'pass'),
@@ -281,7 +283,7 @@ function renderScanTable(scans) {
     }
 
     return el('tr', {}, [
-      el('td', { 'data-label': 'Scanner', text: scan?.tool || 'Unknown scanner' }),
+      el('td', { 'data-label': 'Scanner', text: scan?.tool || scan?.scanner || scan?.name || 'Unknown scanner' }),
       el('td', { 'data-label': 'Status' }, badge(status, statusClass(status).replace('status-', ''))),
       el('td', { 'data-label': 'Engine', className: 'mono', text: scan?.engine_version || '—' }),
       el('td', { 'data-label': 'Summary & Reason' }, detailNodes),
@@ -309,8 +311,9 @@ function renderScanTable(scans) {
 
 function renderHygieneCard(hygiene) {
   const data = hygiene ?? {};
-  const status = data.status || 'not_available';
-  const violations = Array.isArray(data.violations) ? data.violations : [];
+  const status = String(data.status || 'not_available').toLowerCase();
+  const findings = data.violations ?? data.findings;
+  const violations = Array.isArray(findings) ? findings : [];
   const symlinks = Array.isArray(data.symlinks) ? data.symlinks : [];
 
   return el('article', { className: 'evidence-card' }, [
@@ -322,7 +325,7 @@ function renderHygieneCard(hygiene) {
       badge(status, statusClass(status).replace('status-', '')),
     ]),
     el('dl', { className: 'data-list' }, [
-      ...makeDataRow('Files Scanned', el('span', { className: 'mono', text: String(data.files_scanned ?? 0) })),
+      ...makeDataRow('Files Scanned', el('span', { className: 'mono', text: String(data.files_scanned ?? data.scanned_files ?? 0) })),
       ...makeDataRow('Secret Violations', badge(String(violations.length), violations.length === 0 && status === 'pass' ? 'pass' : violations.length > 0 ? 'fail' : 'na')),
       ...makeDataRow('Symlinks Found', badge(String(symlinks.length), symlinks.length === 0 && status === 'pass' ? 'pass' : symlinks.length > 0 ? 'fail' : 'na')),
       data.reason ? makeDataRow('Notes', el('span', { text: data.reason })) : [],
@@ -359,8 +362,8 @@ export function renderEvidence(container, data) {
       el('h3', { text: 'SHA-256 Integrity Comparison' }),
       renderShaTable(evidence),
     ]),
-    renderDiffSection(evidence.content_diff),
+    renderDiffSection(evidence.content_diff ?? evidence.diff),
     renderScanTable(evidence.scans),
-    renderHygieneCard(evidence.secret_hygiene),
+    renderHygieneCard(evidence.secret_hygiene ?? evidence.hygiene),
   );
 }

@@ -123,7 +123,7 @@ function Invoke-DefenderScan {
     }
 
     $reasonText = if ($rawOutput) {
-        "MpCmdRun.exe exited with code $exitCode: $rawOutput"
+        "MpCmdRun.exe exited with code ${exitCode}: $rawOutput"
     } else {
         "MpCmdRun.exe exited with code $exitCode (Defender service may be disabled or unavailable)."
     }
